@@ -3,72 +3,61 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personalização de Motos | Oficial</title>
-    <!-- Esta linha abaixo conecta o HTML com o CSS. Deixe os dois arquivos na mesma pasta. -->
-    <link rel="stylesheet" href="style.css">
+    <meta name="theme-color" content="#151515">
+    <meta name="description" content="Personalização de motos em Maringá: pintura, envelopamento, banco, iluminação e acessórios. Conheça os serviços e peça um orçamento." />
+    <title>Personalização de Motos | Kauã e João Pedro</title>
+    <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
-
-    <!-- Cabeçalho com o novo nome -->
-    <header>
-        <h1 class="logo">Personalização de Motos</h1>
-        <nav class="menu">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="Rate.html">Avaliações</a></li>
-            </ul>
-        </nav>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Personalização de Motos — página inicial"><span class="brand-mark" aria-hidden="true">PM</span><span>GARAGEM <strong>PERSONALIZADA</strong><small>ESTILO DE RUA. FEITO PARA VOCÊ.</small></span></a>
+        <nav aria-label="Navegação principal"><ul class="menu"><li><a class="nav-link active" href="index.html" aria-current="page">Início</a></li><li><a class="nav-link" href="#servicos">Serviços e preços</a></li><li><a class="nav-link" href="Rate.html">Avaliações</a></li></ul></nav>
+        <a class="header-cta" href="quote.html">Pedir orçamento <span aria-hidden="true">↗</span></a>
     </header>
-
-    <!-- Conteúdo Principal -->
-    <main>
-        
-        <!-- Seção de Fotos das Motos -->
-        <section id="galeria">
-            <h2>Trabalhos Recentes</h2>
-            <article class="container-fotos">
-                <!-- Imagens com links visuais temporários. Substitua pelo caminho das suas fotos -->
-                <div class="foto-moto">
-                    <img src="moto1.jpg" alt="Moto customizada 1">
-                </div>
-                <div class="foto-moto">
-                    <img src="moto2.jpg" alt="Moto customizada 2">
-                </div>
-                <div class="foto-moto">
-                    <img src="moto3.jpg" alt="Moto customizada 3">
-                </div>
-            </article>
+    <section class="accessibility" aria-labelledby="access-title">
+        <div class="access-copy"><span class="access-icon" aria-hidden="true">Aa</span><div><h2 id="access-title">Acessibilidade</h2><p>Adapte a leitura ao seu jeito. Selecione para ativar ou desativar.</p></div></div>
+        <div class="access-controls" role="group" aria-label="Preferências de acessibilidade">
+            <button type="button" class="access-toggle" data-mode="dislexia" aria-pressed="false">Dislexia · leitura</button>
+            <button type="button" class="access-toggle" data-mode="visao" aria-pressed="false">Baixa visão · ampliar</button>
+            <button type="button" class="access-toggle" data-mode="contraste" aria-pressed="false">Alto contraste</button>
+            <button type="button" class="access-toggle" data-mode="leitor" aria-pressed="false">Leitor de tela · apoio</button>
+        </div>
+        <p class="sr-only" id="access-status" role="status" aria-live="polite"></p>
+    </section>
+    <main id="conteudo">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-content"><p class="eyebrow"><span></span> SUA MOTO, SUA ASSINATURA</p><h1 id="hero-title">Não é só uma moto.<br><span>É a sua ideia na rua.</span></h1><p class="hero-intro">Personalização com atenção aos detalhes, do primeiro esboço ao último acabamento. Conte o que você imaginou — a gente ajuda a tirar do papel.</p><div class="hero-actions"><a class="button button-primary" href="#servicos">Explorar serviços <span aria-hidden="true">↓</span></a><a class="button button-quiet" href="quote.html">Conversar sobre meu projeto <span aria-hidden="true">↗</span></a></div><div class="hero-note"><span class="note-line" aria-hidden="true"></span><span>Projetos pensados para a sua moto — não uma solução igual para todo mundo.</span></div></div>
+            <div class="hero-stamp" aria-label="Feito para rodar com identidade"><span>FEITO PARA</span><strong>RODAR<br>COM<br>IDENTIDADE</strong><span class="stamp-star" aria-hidden="true">✳</span></div>
         </section>
-
-        <!-- Seção de Vídeo -->
-        <section id="midia">
-            <h2>Motos em Ação</h2>
-            <article class="container-video">
-                <iframe width="560" height="315" src="https://www.youtube.com/embed/OInjSPrRKyk?si=XHkUjoffZugaskLu&amp;start=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-            </article>
+        <section class="intro-row" aria-label="Sobre o nosso trabalho"><p class="eyebrow">PERSONALIZAÇÃO COM PROPÓSITO</p><p>Seu modelo, seu uso, seu estilo. A gente conversa sobre cada escolha para montar um visual que faça sentido pra você.</p></section>
+        <section id="servicos" class="services-section" aria-labelledby="services-title">
+            <div class="section-heading"><div><p class="eyebrow">ESCOLHA POR ONDE COMEÇAR</p><h2 id="services-title">Peças únicas.<br><span>Detalhes que mudam tudo.</span></h2></div><p>Valores iniciais para você planejar. Cada orçamento considera o modelo da moto, os materiais e o nível de acabamento.</p></div>
+            <div class="service-grid">
+                <article class="service-card"><span class="service-number">01 / VISUAL</span><h3>Pintura personalizada</h3><p>Combinação de cores, faixas e detalhes para deixar a identidade do projeto aparecer.</p><div class="service-bottom"><span>A partir de</span><strong>R$ 1.200</strong></div></article>
+                <article class="service-card"><span class="service-number">02 / PROTEÇÃO</span><h3>Envelopamento</h3><p>Acabamentos foscos, brilhantes ou texturizados para renovar o visual da carenagem.</p><div class="service-bottom"><span>A partir de</span><strong>R$ 850</strong></div></article>
+                <article class="service-card"><span class="service-number">03 / CONFORTO</span><h3>Banco sob medida</h3><p>Formato e revestimento escolhidos para combinar com o uso e o desenho da sua moto.</p><div class="service-bottom"><span>A partir de</span><strong>R$ 650</strong></div></article>
+                <article class="service-card"><span class="service-number">04 / PRESENÇA</span><h3>Iluminação LED</h3><p>Atualização visual com instalação planejada para o modelo e a proposta do projeto.</p><div class="service-bottom"><span>A partir de</span><strong>R$ 390</strong></div></article>
+                <article class="service-card"><span class="service-number">05 / ACABAMENTO</span><h3>Detalhes e acessórios</h3><p>Manoplas, retrovisores e pequenos componentes para fechar a composição.</p><div class="service-bottom"><span>A partir de</span><strong>R$ 180</strong></div></article>
+                <article class="service-card featured"><span class="service-number">06 / PROJETO COMPLETO</span><h3>Customização completa</h3><p>Uma proposta feita junto com você, combinando diferentes serviços e acabamentos.</p><div class="service-bottom"><span>Orçamento personalizado</span><a href="quote.html">Solicitar ↗</a></div></article>
+            </div>
+            <p class="price-note"><span aria-hidden="true">i</span> Preços de referência. O valor final depende do modelo, dos materiais e do escopo. Confirmamos tudo antes de iniciar o serviço.</p>
         </section>
-
-        <!-- Seção de Localização -->
-        <section id="visite">
-            <h2>Onde Estamos</h2>
-            <article class="container-mapa">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3703943.656161078!2d-55.65193093749997!3d-24.96160699999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ecd129da8a63bf%3A0xfbbd9bf3367fafc!2sGP1%20Motos%20Kawasaki%20Maring%C3%A1!5e0!3m2!1spt-BR!2sbr!4v1783295513069!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-            </article>
-        </section>
-
+        <section class="gallery-section" aria-labelledby="gallery-title"><div class="section-heading gallery-heading"><div><p class="eyebrow">NA PRÁTICA</p><h2 id="gallery-title">Cada projeto tem <span>seu próprio caminho.</span></h2></div><p>Algumas referências de estilos e motos que inspiram novas ideias.</p></div><div class="gallery-grid"><figure class="gallery-item gallery-wide"><img src="moto1.jpg" alt="Moto customizada em tons escuros, com acabamento clássico" loading="lazy"><figcaption>Clássica com personalidade</figcaption></figure><figure class="gallery-item"><img src="moto2.jpg" alt="Moto vermelha com visual customizado em ambiente urbano" loading="lazy"><figcaption>Cor que chama atenção</figcaption></figure><figure class="gallery-item"><img src="moto3.jpg" alt="Moto preta com visual urbano e detalhes escuros" loading="lazy"><figcaption>Urbana e essencial</figcaption></figure></div></section>
+        <section class="project-cta" aria-labelledby="cta-title"><p class="eyebrow">O PRÓXIMO PROJETO PODE SER O SEU</p><h2 id="cta-title">Sua ideia merece<br><span>sair da garagem.</span></h2><a class="button button-primary" href="quote.html">Vamos conversar <span aria-hidden="true">↗</span></a></section>
     </main>
-
-    <!-- Barra Lateral -->
-    <aside>
-        <h3>Contato Rápido</h3>
-        <p>Email: kaua.borges@gmail.com</p>
-        <p>Telefone: (44) 12345-6789</p>
-    </aside>
-
-    <!-- Rodapé -->
-    <footer>
-        <p>&copy; 2026 Kauã e João Pedro. Todos os direitos reservados.</p>
-    </footer>
-
+    <footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">PM</span><span>GARAGEM <strong>PERSONALIZADA</strong><small>ESTILO DE RUA. FEITO PARA VOCÊ.</small></span></a><p>Uma moto com a sua cara começa com uma boa conversa.</p><a href="mailto:kaua.borges@gmail.com">kaua.borges@gmail.com</a><span class="copyright">© 2026 Kauã e João Pedro</span></footer>
+    <script>
+        const modes = { dislexia: "modo-leitura", visao: "modo-visao", contraste: "modo-contraste", leitor: "modo-leitor" };
+        const status = document.querySelector("#access-status");
+        document.querySelectorAll(".access-toggle").forEach((button) => {
+            button.addEventListener("click", () => {
+                const active = button.getAttribute("aria-pressed") !== "true";
+                button.setAttribute("aria-pressed", String(active));
+                document.body.classList.toggle(modes[button.dataset.mode], active);
+                status.textContent = `${button.textContent}: ${active ? "ativado" : "desativado"}.`;
+            });
+        });
+    </script>
 </body>
 </html>

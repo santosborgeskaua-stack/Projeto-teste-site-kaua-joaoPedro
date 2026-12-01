@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#151515">
+    <meta name="description" content="Monte uma simulação de orçamento para personalizar sua moto." />
+    <title>Simule seu orçamento | Garagem Personalizada</title>
+    <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Garagem Personalizada — página inicial"><span class="brand-mark" aria-hidden="true">PM</span><span>GARAGEM <strong>PERSONALIZADA</strong><small>ESTILO DE RUA. FEITO PARA VOCÊ.</small></span></a>
+        <nav aria-label="Navegação principal"><ul class="menu"><li><a class="nav-link" href="index.html">Início</a></li><li><a class="nav-link" href="index.html#servicos">Serviços e preços</a></li><li><a class="nav-link" href="Rate.html">Avaliações</a></li></ul></nav>
+        <a class="header-cta" href="quote.html" aria-current="page">Simular orçamento <span aria-hidden="true">↗</span></a>
+    </header>
+    <section class="accessibility" aria-labelledby="access-title">
+        <div class="access-copy"><span class="access-icon" aria-hidden="true">Aa</span><div><h2 id="access-title">Acessibilidade</h2><p>Adapte a leitura ao seu jeito. Selecione para ativar ou desativar.</p></div></div>
+        <div class="access-controls" role="group" aria-label="Preferências de acessibilidade"><button type="button" class="access-toggle" data-mode="dislexia" aria-pressed="false">Dislexia · leitura</button><button type="button" class="access-toggle" data-mode="visao" aria-pressed="false">Baixa visão · ampliar</button><button type="button" class="access-toggle" data-mode="contraste" aria-pressed="false">Alto contraste</button><button type="button" class="access-toggle" data-mode="leitor" aria-pressed="false">Leitor de tela · apoio</button></div>
+        <p class="sr-only" id="access-status" role="status" aria-live="polite"></p>
+    </section>
+    <main id="conteudo" class="quote-main">
+        <div class="quote-heading"><p class="eyebrow">SEU PROJETO COMEÇA AQUI</p><h1>Vamos montar<br><span>essa ideia?</span></h1><p>Escolha os serviços e conte um pouco sobre sua moto. Você vê uma estimativa antes de enviar a simulação.</p></div>
+        <div class="quote-demo-note" role="note"><span aria-hidden="true">i</span><p><strong>Prévia demonstrativa:</strong> os valores são referências iniciais. Esta simulação não envia seus dados nem gera um pedido real.</p></div>
+        <form class="quote-layout" id="quote-form">
+            <div class="quote-form-content">
+                <section class="quote-block" aria-labelledby="moto-title"><div class="quote-block-heading"><span>01</span><div><h2 id="moto-title">Sobre a sua moto</h2><p>Assim fica mais fácil imaginar o resultado.</p></div></div><div class="quote-fields"><div class="quote-field"><label for="modelo">Marca e modelo</label><input id="modelo" name="modelo" type="text" placeholder="Ex.: Honda CB 500" autocomplete="off" required></div><div class="quote-field quote-field-small"><label for="ano">Ano</label><input id="ano" name="ano" type="number" inputmode="numeric" min="1950" max="2027" placeholder="2022"></div></div></section>
+                <section class="quote-block" aria-labelledby="service-title"><div class="quote-block-heading"><span>02</span><div><h2 id="service-title">O que vamos personalizar?</h2><p>Selecione uma ou mais opções para montar sua estimativa.</p></div></div><fieldset class="quote-options"><legend class="sr-only">Selecione os serviços desejados</legend><label class="quote-option"><input type="checkbox" name="servicos" value="pintura" data-price="1200"><span class="option-check" aria-hidden="true"></span><span class="option-description"><strong>Pintura personalizada</strong><small>Cores, faixas e acabamento</small></span><span class="option-price">R$ 1.200+</span></label><label class="quote-option"><input type="checkbox" name="servicos" value="envelopamento" data-price="850"><span class="option-check" aria-hidden="true"></span><span class="option-description"><strong>Envelopamento</strong><small>Fosco, brilhante ou texturizado</small></span><span class="option-price">R$ 850+</span></label><label class="quote-option"><input type="checkbox" name="servicos" value="banco" data-price="650"><span class="option-check" aria-hidden="true"></span><span class="option-description"><strong>Banco sob medida</strong><small>Formato e revestimento</small></span><span class="option-price">R$ 650+</span></label><label class="quote-option"><input type="checkbox" name="servicos" value="iluminacao" data-price="390"><span class="option-check" aria-hidden="true"></span><span class="option-description"><strong>Iluminação LED</strong><small>Instalação conforme o modelo</small></span><span class="option-price">R$ 390+</span></label><label class="quote-option"><input type="checkbox" name="servicos" value="acessorios" data-price="180"><span class="option-check" aria-hidden="true"></span><span class="option-description"><strong>Detalhes e acessórios</strong><small>Manoplas, retrovisores e mais</small></span><span class="option-price">R$ 180+</span></label></fieldset><div class="quote-field"><label for="ideia">Tem algum detalhe em mente? <span class="optional-label">Opcional</span></label><textarea id="ideia" name="ideia" rows="4" placeholder="Descreva as cores, referências ou o estilo que você imagina."></textarea></div></section>
+                <section class="quote-block" aria-labelledby="contact-title"><div class="quote-block-heading"><span>03</span><div><h2 id="contact-title">Como falar com você?</h2><p>Os campos abaixo são apenas parte da demonstração.</p></div></div><div class="quote-fields quote-fields-contact"><div class="quote-field"><label for="nome">Seu nome</label><input id="nome" name="nome" type="text" autocomplete="name" placeholder="Seu nome" required></div><div class="quote-field"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" placeholder="voce@exemplo.com" required></div></div></section>
+            </div>
+            <aside class="quote-summary" aria-labelledby="summary-title"><p class="eyebrow">RESUMO DO PROJETO</p><h2 id="summary-title">Sua estimativa</h2><ul class="summary-services" id="summary-services"><li class="summary-empty">Selecione os serviços para começar.</li></ul><div class="summary-total"><span>Estimativa inicial</span><strong id="summary-total" aria-live="polite">R$ 0</strong></div><p class="summary-disclaimer">Referência aproximada. O orçamento final depende da moto, dos materiais e do escopo.</p><button class="button button-primary quote-submit" type="submit">Simular orçamento <span aria-hidden="true">↗</span></button><p class="summary-privacy">Demonstração de interface: nada será enviado ou armazenado.</p><div class="quote-success" id="quote-success" role="status" aria-live="polite" tabindex="-1" hidden></div></aside>
+        </form>
+        <p class="quote-back"><a href="index.html">← Voltar para conhecer os serviços</a></p>
+    </main>
+    <footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">PM</span><span>GARAGEM <strong>PERSONALIZADA</strong><small>ESTILO DE RUA. FEITO PARA VOCÊ.</small></span></a><p>Uma moto com a sua cara começa com uma boa conversa.</p><a href="mailto:kaua.borges@gmail.com">kaua.borges@gmail.com</a><span class="copyright">© 2026 Kauã e João Pedro</span></footer>
+    <script>
+        const modes = { dislexia: "modo-leitura", visao: "modo-visao", contraste: "modo-contraste", leitor: "modo-leitor" };
+        const accessStatus = document.querySelector("#access-status");
+        document.querySelectorAll(".access-toggle").forEach((button) => {
+            button.addEventListener("click", () => {
+                const active = button.getAttribute("aria-pressed") !== "true";
+                button.setAttribute("aria-pressed", String(active));
+                document.body.classList.toggle(modes[button.dataset.mode], active);
+                accessStatus.textContent = `${button.textContent}: ${active ? "ativado" : "desativado"}.`;
+            });
+        });
+
+        const quoteForm = document.querySelector("#quote-form");
+        const serviceInputs = [...quoteForm.querySelectorAll('input[name="servicos"]')];
+        const serviceList = document.querySelector("#summary-services");
+        const totalElement = document.querySelector("#summary-total");
+        const successMessage = document.querySelector("#quote-success");
+        const currency = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 0 });
+
+        function updateEstimate() {
+            const selected = serviceInputs.filter((input) => input.checked);
+            const total = selected.reduce((sum, input) => sum + Number(input.dataset.price), 0);
+            serviceList.replaceChildren();
+            if (selected.length === 0) {
+                const emptyItem = document.createElement("li");
+                emptyItem.className = "summary-empty";
+                emptyItem.textContent = "Selecione os serviços para começar.";
+                serviceList.append(emptyItem);
+            } else {
+                selected.forEach((input) => {
+                    const item = document.createElement("li");
+                    const label = input.closest(".quote-option").querySelector(".option-description strong").textContent;
+                    const name = document.createElement("span");
+                    const price = document.createElement("strong");
+                    name.textContent = label;
+                    price.textContent = currency.format(Number(input.dataset.price));
+                    item.append(name, price);
+                    serviceList.append(item);
+                });
+            }
+            totalElement.textContent = currency.format(total);
+            successMessage.hidden = true;
+        }
+
+        serviceInputs.forEach((input) => input.addEventListener("change", updateEstimate));
+        quoteForm.addEventListener("submit", (event) => {
+            event.preventDefault();
+            if (!quoteForm.reportValidity()) return;
+            const model = document.querySelector("#modelo").value.trim();
+            const selected = serviceInputs.filter((input) => input.checked);
+            successMessage.textContent = selected.length
+                ? `Simulação pronta para ${model}. Estimativa inicial: ${totalElement.textContent}. Nenhum pedido foi enviado.`
+                : `Preencha os dados de ${model} e selecione pelo menos um serviço para ver a estimativa. Nenhum pedido foi enviado.`;
+            successMessage.hidden = false;
+            successMessage.focus();
+        });
+    </script>
+</body>
+</html>

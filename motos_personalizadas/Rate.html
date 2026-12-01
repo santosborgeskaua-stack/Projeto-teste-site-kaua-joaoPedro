@@ -3,58 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Avaliação de Atendimento | Personalização de Motos</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="theme-color" content="#151515">
+    <meta name="description" content="Compartilhe como foi sua experiência com a Garagem Personalizada." />
+    <title>Avaliações | Garagem Personalizada</title>
+    <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
-
-    <header>
-        <h1 class="logo">Personalização de Motos</h1>
-        <nav class="menu">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="Rate.html">Avaliações</a></li>
-            </ul>
-        </nav>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Garagem Personalizada — página inicial"><span class="brand-mark" aria-hidden="true">PM</span><span>GARAGEM <strong>PERSONALIZADA</strong><small>ESTILO DE RUA. FEITO PARA VOCÊ.</small></span></a>
+        <nav aria-label="Navegação principal"><ul class="menu"><li><a class="nav-link" href="index.html">Início</a></li><li><a class="nav-link" href="index.html#servicos">Serviços e preços</a></li><li><a class="nav-link active" href="Rate.html" aria-current="page">Avaliações</a></li></ul></nav>
+        <a class="header-cta" href="quote.html">Pedir orçamento <span aria-hidden="true">↗</span></a>
     </header>
-
-    <main>
-        <section id="form-avaliacao">
-            <h2>Avalie Nosso Atendimento</h2>
-            <form action="#" method="post" class="form-avaliacao">
-                <label for="nome">Nome:</label>
-                <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
-
-                <label for="email">Email:</label>
-                <input type="email" id="email" name="email" placeholder="seu@email.com" required>
-
-                <label for="nota">Nota do Atendimento:</label>
-                <select id="nota" name="nota" required>
-                    <option value="">Selecione...</option>
-                    <option value="5">5 - Excelente</option>
-                    <option value="4">4 - Bom</option>
-                    <option value="3">3 - Regular</option>
-                    <option value="2">2 - Ruim</option>
-                    <option value="1">1 - Péssimo</option>
-                </select>
-
-                <label for="mensagem">Comentário:</label>
-                <textarea id="mensagem" name="mensagem" rows="5" placeholder="Conte-nos sobre sua experiência..." required></textarea>
-
-                <button type="submit">Enviar Avaliação</button>
-            </form>
-        </section>
-    </main>
-
-    <aside>
-        <h3>Contato Rápido</h3>
-        <p>Email: kaua.borges@gmail.com</p>
-        <p>Telefone: (44) 12345-6789</p>
-    </aside>
-
-    <footer>
-        <p>&copy; 2026 Kauã e João Pedro. Todos os direitos reservados.</p>
-    </footer>
-
+    <section class="accessibility" aria-labelledby="access-title">
+        <div class="access-copy"><span class="access-icon" aria-hidden="true">Aa</span><div><h2 id="access-title">Acessibilidade</h2><p>Adapte a leitura ao seu jeito. Selecione para ativar ou desativar.</p></div></div>
+        <div class="access-controls" role="group" aria-label="Preferências de acessibilidade"><button type="button" class="access-toggle" data-mode="dislexia" aria-pressed="false">Dislexia · leitura</button><button type="button" class="access-toggle" data-mode="visao" aria-pressed="false">Baixa visão · ampliar</button><button type="button" class="access-toggle" data-mode="contraste" aria-pressed="false">Alto contraste</button><button type="button" class="access-toggle" data-mode="leitor" aria-pressed="false">Leitor de tela · apoio</button></div>
+        <p class="sr-only" id="access-status" role="status" aria-live="polite"></p>
+    </section>
+    <main id="conteudo" class="rate-main"><section class="rate-panel" aria-labelledby="rate-title"><p class="eyebrow">SUA OPINIÃO FAZ DIFERENÇA</p><h1 id="rate-title">Conta pra gente<br><span>como foi.</span></h1><p class="rate-intro">Seu comentário ajuda a gente a cuidar melhor de cada detalhe. Preencha o formulário para compartilhar sua experiência.</p><form action="mailto:kaua.borges@gmail.com" method="post" enctype="text/plain" class="form-avaliacao"><label for="nome">Seu nome</label><input type="text" id="nome" name="nome" autocomplete="name" placeholder="Como podemos chamar você?" required><label for="email">Seu e-mail</label><input type="email" id="email" name="email" autocomplete="email" placeholder="voce@exemplo.com" required><label for="nota">Como você avalia o atendimento?</label><select id="nota" name="nota" required><option value="">Escolha uma nota</option><option value="5">5 — Excelente</option><option value="4">4 — Muito bom</option><option value="3">3 — Bom</option><option value="2">2 — Pode melhorar</option><option value="1">1 — Insatisfatório</option></select><label for="mensagem">O que você gostaria de contar?</label><textarea id="mensagem" name="mensagem" rows="5" placeholder="Seu projeto, o atendimento, os detalhes…" required></textarea><button type="submit">Enviar avaliação <span aria-hidden="true">↗</span></button><p class="form-note">O envio abre seu aplicativo de e-mail para encaminhar a avaliação.</p></form></section></main>
+    <footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">PM</span><span>GARAGEM <strong>PERSONALIZADA</strong><small>ESTILO DE RUA. FEITO PARA VOCÊ.</small></span></a><p>Uma moto com a sua cara começa com uma boa conversa.</p><a href="mailto:kaua.borges@gmail.com">kaua.borges@gmail.com</a><span class="copyright">© 2026 Kauã e João Pedro</span></footer>
+    <script>
+        const modes = { dislexia: "modo-leitura", visao: "modo-visao", contraste: "modo-contraste", leitor: "modo-leitor" };
+        const status = document.querySelector("#access-status");
+        document.querySelectorAll(".access-toggle").forEach((button) => {
+            button.addEventListener("click", () => {
+                const active = button.getAttribute("aria-pressed") !== "true";
+                button.setAttribute("aria-pressed", String(active));
+                document.body.classList.toggle(modes[button.dataset.mode], active);
+                status.textContent = `${button.textContent}: ${active ? "ativado" : "desativado"}.`;
+            });
+        });
+    </script>
 </body>
 </html>
